@@ -1,0 +1,5 @@
+2025-11-13 14:24:16,132 - ClipGuard - INFO - 使用默认配置
+2025-11-13 14:24:16,579 - ClipGuard - INFO - 配置保存成功: config.json
+2025-11-13 14:24:16,579 - ClipGuard - INFO - 命名规则已设置为: img_{timestamp}_{index}
+2025-11-13 14:24:16,579 - ClipGuard - INFO - 命名规则更改为: img_{timestamp}_{index}
+2025-11-13 14:24:16,579 - ClipGuard - INFO - 视图配置更新成功
